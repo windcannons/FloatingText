@@ -1,5 +1,8 @@
 # -*- mode: python ; coding: utf-8 -*-
+import os
 
+block_cipher = None
+icon_path = os.path.join(os.path.dirname(os.path.abspath(SPEC)), 'warmMain.ico')
 
 a = Analysis(
     ['warm.py'],
@@ -35,4 +38,5 @@ exe = EXE(
     target_arch=None,
     codesign_identity=None,
     entitlements_file=None,
+    icon=icon_path,
 )

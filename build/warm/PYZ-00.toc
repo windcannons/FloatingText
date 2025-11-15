@@ -1,4 +1,4 @@
-('D:\\kzcx\\warm-main\\build\\warm\\PYZ-00.pyz',
+('D:\\myObject\\warm-main\\build\\warm\\PYZ-00.pyz',
  [('PyQt5', 'D:\\python\\Lib\\site-packages\\PyQt5\\__init__.py', 'PYMODULE'),
   ('__future__', 'D:\\python\\Lib\\__future__.py', 'PYMODULE'),
   ('_colorize', 'D:\\python\\Lib\\_colorize.py', 'PYMODULE'),
